@@ -8,6 +8,7 @@
 self = [
   "nixlab-health",
   "gpu-scheduling",
+  "worktree-convention",
   "comfyui-imagegen",
   "dealbot-ovhaf",
   "langflow-flows",
