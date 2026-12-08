@@ -11,7 +11,6 @@ self = [
   "worktree-convention",
   "rex",
   "comfyui-imagegen",
-  "dealbot-ovhaf",
   "langflow-flows",
   "vault-organize",
   "vault-classify",
