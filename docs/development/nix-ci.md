@@ -1,10 +1,9 @@
 # Nix CI
 
-The flake exposes eight real evaluation checks under `checks.x86_64-linux`:
+The flake exposes seven real evaluation checks under `checks.x86_64-linux`:
 
 - `comfyui-imagegen-eval`
 - `dagster-skills-eval`
-- `dealbot-ovhaf-eval`
 - `langflow-flows-eval`
 - `pnf-signals-eval`
 - `vault-classify-eval`
